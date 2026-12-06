@@ -13,6 +13,8 @@ Without this skill, an AI that builds things for you tends to ask questions you 
 With it, Claude:
 
 - **asks with choices** — short options, a recommended one first, and always "Not sure, you pick"
+- **asks enough to get it right** — a round of ten or more easy questions at each stage, a few at a time, and you can say "that's enough, pick the rest for me" whenever you like
+- **finishes what it builds** — before showing you anything it goes through the app as a first-time user: empty screens, wrong input, phone size, clear words
 - **never asks you to type commands** — you get one file to double-click or one link to open
 - **shows a preview first**, before spending time on the real thing
 - **keeps the first version small** and writes down everything else under "Not yet"
@@ -54,6 +56,8 @@ Then just describe what you want. You don't need to mention the skill.
 ```
 SKILL.md                  the instructions Claude follows
 references/               one short guide per kind of thing: web, mobile, game, desktop, automation
+references/questions.md   the question rounds (10+ questions per stage)
+references/quality.md     the finish pass that turns "it runs" into "I want to use this"
 assets/STATUS-template.md the status board
 evals/                    test requests used to check the skill
 ```

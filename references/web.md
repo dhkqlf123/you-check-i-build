@@ -15,6 +15,18 @@ Start one level lower than you think you need. Moving up later is easy; a person
 - For single-file apps, tell them which file to double-click.
 - For apps with a server, start it yourself and give them the link. Add a start file they can double-click later (`start.bat` on Windows, `start.command` on Mac) so they never need a terminal.
 
+## When the phone is the point
+
+If the main thing the app does happens on a phone — taking a photo, noting something on the go, showing it to a customer at the counter — then an app that opens only on their computer is not a first version, it is the wrong thing. Opening on the phone belongs **in the first version**, and its check is done on the real phone by the person (🔎 until they confirm).
+
+Ask which way they want, in plain words, with the cost of each:
+
+- **At home, on the same Wi-Fi** (recommended to start: free, no account, nothing published) — the app runs on their computer and the phone opens it through the home network. It works only while the computer is on and the phone is on the same Wi-Fi. Give them the address as a link and as a QR code on the computer's screen. Protect it with a short code they choose, shown on the computer, because anyone on that Wi-Fi could otherwise open it — and never let the phone side read or change secret keys. The computer may ask once whether to allow this on the network; that click is theirs.
+- **Anywhere, through the internet** — needs a free hosting account and puts it online, so it goes through step 8 and step 9, and their records must then be saved somewhere that survives (not only on the computer). Say what could cost money later.
+- **Computer first, phone next** — only if they choose it knowing the above.
+
+Build the screens phone-first either way: check at 360 px before the wide screen, main button at the bottom.
+
 ## Before calling a feature ✅
 
 Open it in a real browser if you have one, click through the feature, and look at the result. Check a narrow phone-sized window too. If you have no browser tool, say that you could not look at it and mark what you verified another way.

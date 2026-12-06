@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: gym-attendance-app
+expected_outcome: |
+  A small attendance app a gym owner can open with one action, with a short plan, an honest status list and click-checks, explained in plain Korean.

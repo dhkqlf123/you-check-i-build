@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: cat-jump-game
+expected_outcome: |
+  A playable jumping game opened with one action, controls shown on screen, restart after losing, with plan, status list and click-checks in plain Korean.
